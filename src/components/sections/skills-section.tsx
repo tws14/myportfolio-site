@@ -5,7 +5,7 @@ export function SkillsSection() {
   return (
     <section id="skills" className="scroll-mt-[52px] bg-white px-6 py-[58px] sm:py-[70px] lg:scroll-mt-[50px] lg:min-h-[639px] lg:px-0 lg:py-[29px]">
       <SectionHeading>SKILLS</SectionHeading>
-      <div className="mx-auto mt-[76px] grid max-w-[960px] grid-cols-1 gap-[84px] text-center sm:grid-cols-2 sm:gap-10 lg:mt-[81px] lg:max-w-[960px] lg:gap-[90px]">
+      <div className="mx-auto mt-[76px] grid max-w-[1080px] grid-cols-1 gap-[84px] text-center lg:mt-[81px] lg:grid-cols-3 lg:gap-10">
         {skillGroups.map((group) => (
           <section key={group.title}>
             <h3 className="mx-auto max-w-[360px] text-[31px] font-medium leading-[1.05] lg:text-[30px] lg:leading-[1.15]">{group.title}</h3>
