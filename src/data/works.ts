@@ -21,7 +21,7 @@ export const works = [
     title: "Web Design",
     description: "ポートフォリオサイトデザイン",
     tool: "#Figma",
-    image: "/images/portfolio-site-design.png",
+    image: "/images/portfolio-site-design-beta.png",
     alt: "ポートフォリオサイトのデザイン",
     width: 1440,
     height: 3504,
